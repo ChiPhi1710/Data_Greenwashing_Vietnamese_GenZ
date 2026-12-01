@@ -1,6 +1,6 @@
 Survey Data
 
-This repository contains the survey data collected for the manuscript: "Seen but not punished: The detection–response gap in Vietnamese Generation Z consumers' reactions to greenwashing". Submitted to Journal of Promotion Management.
+This repository contains the survey data collected for the manuscript: "Three cheap checks that overturned a clean experimental result: auditing allocation integrity in multi-link online vignette studies". Submitted to International Journal of Social Research Methodology.
 
 The data were exported directly from Google Forms. Each file is provided in the original Vietnamese (VNM) and in an English translation (ENG).
 
